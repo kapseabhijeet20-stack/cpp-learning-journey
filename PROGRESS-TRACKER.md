@@ -20,8 +20,8 @@ An honest record of where I stand in each chapter.
 |--------|-------|
 | Chapters completed | 0 |
 | Chapters in progress | 4 |
-| Questions with solutions | 8 (0 attempted by me) |
-| Programs written | 0 (1 demo provided) |
+| Questions with solutions | 12 (0 attempted by me) |
+| Programs written | 0 (2 demos provided) |
 | Learning sessions logged | 1 |
 
 ## Chapter Status
@@ -32,7 +32,7 @@ Chapters follow the GFG course module order. See [LEARNING-ROADMAP.md](LEARNING-
 
 | # | Chapter | Status | Course % | Started | Completed | Questions solved | Weak areas / revision |
 |---|---------|--------|---------:|---------|-----------|------------------|-----------------------|
-| 01 | [C++ Basics](01-Cpp-Basics/README.md) | 🟨 In Progress | 100% | 2026-11-30 | – | 0 of 8 attempted | Who manages each memory level; locality of reference |
+| 01 | [C++ Basics](01-Cpp-Basics/README.md) | 🟨 In Progress | 100% | 2026-11-30 | – | 0 of 12 attempted | Who manages each memory level; locality of reference |
 | 02 | Variables and Data Types | 🟨 In Progress | 57% | – | – | 0 | Notes not yet submitted |
 | 03 | Input Output in C++ | 🟨 In Progress | 55% | – | – | 0 | Notes not yet submitted |
 | 04 | Operators | 🟨 In Progress | 12% | – | – | 0 | Notes not yet submitted |

@@ -129,3 +129,74 @@ Use a finer timer (`std::chrono::microseconds`) to see the small-`N` difference.
 3. The **CPU** repeatedly *fetches* the next instruction (through the cache), *decodes* it, and *executes* it using registers and the ALU.
 4. `std::cout << "..."` puts characters in an output buffer. When it is flushed, a **system call** asks the OS to write them to the terminal, which shows them on the **output device**.
 5. `main` returns, the OS frees the process's memory and returns the exit code (0) to the shell.
+
+---
+
+## CH01-L1-003: The three levels of programming languages
+
+**Concept tested:** language levels · **Status:** Solved
+
+**Answer:**
+
+| Level | Example |
+|-------|---------|
+| Machine language | `B8 02 00 00 00` (x86: put 2 in EAX) |
+| Assembly language | `mov eax, 2` |
+| High-level language | C++, Java, Python: `int total = 2 + 3;` |
+
+---
+
+## CH01-L2-003: Will `app.exe` run on an Android phone?
+
+**Concept tested:** portability of source code vs executables · **Status:** Solved
+
+**Answer:**
+- **`app.exe`: no.** It contains machine code for the laptop's CPU (usually x86-64) and is packaged for Windows. A phone usually has an ARM CPU and runs Android, so it understands neither the instructions nor the file format.
+- **The `.cpp` file: yes, in principle.** Standard C++ source can be recompiled with a compiler that targets ARM and Android. This is the portability that high-level languages provide.
+- **Caveat:** code that uses Windows-only features (for example `windows.h`) would need changes. Code that sticks to standard C++ is the most portable.
+
+---
+
+## CH01-L3-002: Change `+` to `*` and compare the assembly
+
+| Chapter | Level | Concept tested | Source | Status |
+|---------|-------|----------------|--------|--------|
+| 01 | L3 | High-level → assembly translation | Own | Solved |
+
+### Question
+Compile `Code/02_high_level_vs_assembly.cpp` with `-S`, find the `add` function, then change `a + b` to `a * b` and compare.
+
+### Approach
+1. `g++ -std=c++17 -O1 -S 02_high_level_vs_assembly.cpp`
+2. Open the `.s` file and search for `_Z3addii:` (the encoded name of `add(int, int)`).
+3. Edit the source, recompile with `-S`, and compare.
+
+### Result (x86-64, GCC 13, `-O1`; `.` lines and `endbr64` left out)
+
+```text
+a + b                           a * b
+_Z3addii:                       _Z3addii:
+    leal (%rdi,%rsi), %eax          movl  %edi, %eax
+    ret                             imull %esi, %eax
+                                    ret
+```
+
+### Explanation
+- The two arguments arrive in registers `edi` (`a`) and `esi` (`b`); the result is returned in `eax`.
+- For `+`, the compiler uses `lea` (an address-calculation instruction) as a quick way to add two registers into a third, in one instruction.
+- For `*`, it copies `a` into `eax` (`movl`), then multiplies by `b` (`imull`, signed integer multiply).
+- **Lesson:** you change one character in C++; the compiler picks completely different machine instructions for you.
+
+### Common mistakes
+- Searching for `add:` instead of `_Z3addii:`. C++ compilers encode (*mangle*) function names.
+- Compiling with `-O0`: the output is much longer because nothing is optimised, which makes it harder to read.
+
+---
+
+## CH01-L5-003: Compiler vs interpreter
+
+**Concept tested:** translators · **Status:** Solved
+
+**Model answer:** A **compiler** translates the whole program into machine code *before* it runs, producing a separate executable; the compiler isn't needed to run it, and many errors are caught at compile time. An **interpreter** reads and executes the program statement by statement *each time it runs*, with no separate executable; errors show up when the faulty line is reached. **C++ is compiled** (for example with `g++`, `clang++` or MSVC), which is one reason it runs fast.
+
+**Interview tip:** Mention that the line is blurry in practice: Java compiles to bytecode that a virtual machine then interprets or compiles at runtime (JIT). C++ is the classic ahead-of-time compiled language.
