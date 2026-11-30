@@ -1,0 +1,20 @@
+# Compiled binaries and objects
+*.o
+*.obj
+*.exe
+*.out
+*.app
+a.out
+build/
+bin/
+
+# Debug / IDE
+*.dSYM/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# PowerPoint lock files
+~$*.pptx
