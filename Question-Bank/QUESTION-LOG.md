@@ -6,13 +6,22 @@ Master record of every question across all chapters. Format and level definition
 
 | Status | Count |
 |--------|-------|
-| ✅ Solved | 0 |
+| ✅ Solved | 8 |
 | 🔁 Needs Revision | 0 |
 | ❓ Unresolved | 0 |
-| **Total** | **0** |
+| **Total** | **8** |
 
 ## Log
 
+*"Solved" means a full solution is written. Questions not yet attempted by me are listed in the learning log.*
+
 | ID | Chapter | Question (short) | Level | Concept tested | Solution | Status | Date |
 |----|---------|------------------|-------|----------------|----------|--------|------|
-| *No questions yet. They are added as each chapter is studied.* | | | | | | | |
+| CH01-L1-001 | 01 | Order the memory hierarchy levels | L1 | Memory hierarchy | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L1-002 | 01 | Which memories are volatile? | L1 | Volatile vs non-volatile | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L2-001 | 01 | Why not 512 GB of cache? | L2 | Speed/cost/capacity trade-off | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L2-002 | 01 | Cache miss found in RAM, in the shop analogy | L2 | Who manages each level | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L3-001 | 01 | Experiment with N in the cache demo | L3 | Cache, spatial locality | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L4-001 | 01 | Locality when reading a large file once | L4 | Temporal vs spatial locality | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L5-001 | 01 | What is the memory hierarchy and why does it exist? | L5 | Memory hierarchy | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |
+| CH01-L5-002 | 01 | From ./hello to text on the screen | L5 | Program execution | [Solution](../01-Cpp-Basics/Solutions/CH01-solutions.md) | ✅ Solved | 2026-11-30 |

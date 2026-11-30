@@ -8,4 +8,4 @@ Each log records: date, chapter, topics covered, concepts understood, code writt
 
 | Date | Chapter | Topics | Log |
 |------|---------|--------|-----|
-| *No sessions logged yet.* | | | |
+| 2026-11-30 | 01: C++ Basics | Computer organization, memory hierarchy | [Log](2026-11-30.md) |

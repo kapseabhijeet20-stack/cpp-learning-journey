@@ -71,7 +71,7 @@ Chapters follow the course module order. Links appear once I have studied a modu
 | # | Chapter | Status |
 |---|---------|--------|
 | 00 | [Getting Started](00-Getting-Started/README.md) (setup guide) | Reference |
-| 01 | C++ Basics | 🟨 In Progress |
+| 01 | [C++ Basics](01-Cpp-Basics/README.md) | 🟨 In Progress |
 | 02 | Variables and Data Types | 🟨 In Progress |
 | 03 | Input Output in C++ | 🟨 In Progress |
 | 04 | Operators | 🟨 In Progress |
